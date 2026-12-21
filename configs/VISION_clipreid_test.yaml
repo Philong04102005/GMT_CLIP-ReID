@@ -1,0 +1,13 @@
+_BASE_: "VISION_test.yaml"
+MODEL:
+  WEIGHTS: "output/GTR_MOT/VISION_stage2/CH_FPN_1x.pth"
+  CENTERNET:
+    USE_DEFORMABLE: False
+  DLA:
+    LOAD_IMAGENET_WEIGHTS: False
+  ROI_HEADS:
+    NO_BOX_HEAD: False
+VIDEO_TEST:
+  CLIP_REID:
+    ENABLED: True
+    WEIGHTS: "output/clip_reid/MSMT17_clipreid_ViT-B-16_60.pth"
